@@ -1,0 +1,6 @@
+2026-12-03T06:52:59.312Z	INFO	DESKTOP	-	bootstrap: 授权加载完成
+2026-12-03T06:53:06.245Z	INFO	DESKTOP	-	bootstrap: 检查更新完成，开始获取访问令牌
+2026-12-03T06:53:06.248Z	INFO	DESKTOP	-	bootstrap: 访问令牌就绪
+2026-12-03T06:53:08.458Z	INFO	DESKTOP	-	bootstrap: Next 服务已启动
+http://127.0.0.1:23675
+2026-12-03T06:53:10.211Z	INFO	DESKTOP	-	bootstrap: 主界面加载完成
